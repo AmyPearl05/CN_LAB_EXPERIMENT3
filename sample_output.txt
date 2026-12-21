@@ -1,4 +1,4 @@
-Verified execution output captured by running tcp_server.py and tcp_client.py locally.
+Execution output captured after replacing the program files with the lab manual code.
 
 Test file: sample.txt
 File size: 42 bytes
@@ -6,7 +6,7 @@ Verification: The received file was byte-for-byte identical to the source file.
 
 TCP Server terminal:
 TCP File Server listening on port 5001...
-Connected by: ('127.0.0.1', 35130)
+Connected by: ('127.0.0.1', 36180)
 Received sample.txt (42 bytes)
 
 TCP Client terminal:
