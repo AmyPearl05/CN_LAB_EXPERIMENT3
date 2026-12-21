@@ -1,12 +1,18 @@
-Sample Output (as provided in the lab manual)
+Verified execution output captured by running tcp_server.py and tcp_client.py locally.
 
-Server Window
+Test file: sample.txt
+File size: 42 bytes
+Verification: The received file was byte-for-byte identical to the source file.
+
+TCP Server terminal:
 TCP File Server listening on port 5001...
-Connected by: ('127.0.0.1', 54321)
-Received sample.txt (1250 bytes)
+Connected by: ('127.0.0.1', 35130)
+Received sample.txt (42 bytes)
 
-Client Window
-Enter the full path of the file to send: sample.txt
+TCP Client terminal:
+Enter the full path of the file to send: /tmp/cn_exec/tcp/sample.txt
 Connected to TCP server.
 Server: File received successfully
 File transfer completed.
+
+Exit status: 0
